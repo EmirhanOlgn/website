@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { work, workDescription } from "@/data/work";
 import { WorkCard } from "@/components/ui/work-card";
+import { cn } from "@/lib/utils";
 import { FadeIn, Stagger, StaggerItem } from "@/components/ui/motion";
 
 export function SelectedWork() {
@@ -25,7 +26,10 @@ export function SelectedWork() {
 
       <Stagger className="grid gap-3 sm:grid-cols-2">
         {work.map((w) => (
-          <StaggerItem key={w.slug} className="h-full">
+          <StaggerItem
+            key={w.slug}
+            className={cn("h-full", w.image && "sm:col-span-2")}
+          >
             <WorkCard item={w} />
           </StaggerItem>
         ))}

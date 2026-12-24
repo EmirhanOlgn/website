@@ -20,6 +20,19 @@ export type WorkItem = {
 
 export const work: WorkItem[] = [
   {
+    slug: "snowed-under",
+    name: "Snowed Under",
+    tagline: "Browser Game",
+    description:
+      "A cozy 2D snow-shoveling game. Shovel, blow or plow the snow away before the box collapses. 12 levels, playable on desktop and mobile, with no engine and no build step.",
+    role: "Game Design, Developer",
+    year: "2026",
+    tags: ["JavaScript", "Canvas"],
+    site: "https://snow.emir.ws",
+    repo: "https://github.com/EmirhanOlgn/snowed-under",
+    image: "/work/snowed-under.jpg",
+  },
+  {
     slug: "orium-games",
     name: "Orium Games",
     tagline: "Game Platform & Infrastructure",

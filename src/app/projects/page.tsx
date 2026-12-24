@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { work, workDescription } from "@/data/work";
 import { WorkCard } from "@/components/ui/work-card";
+import { cn } from "@/lib/utils";
 import { FadeIn, Stagger, StaggerItem } from "@/components/ui/motion";
 
 export const metadata: Metadata = {
@@ -31,7 +32,10 @@ export default function ProjectsPage() {
 
       <Stagger className="mt-10 grid gap-3 sm:grid-cols-2">
         {work.map((w) => (
-          <StaggerItem key={w.slug} className="h-full">
+          <StaggerItem
+            key={w.slug}
+            className={cn("h-full", w.image && "sm:col-span-2")}
+          >
             <WorkCard item={w} />
           </StaggerItem>
         ))}
