@@ -19,22 +19,9 @@ export function WorkCard({
       className={cn(
         "group relative flex h-full flex-col gap-3 rounded-xl border border-border bg-card/40 p-5 transition-all",
         "hover:-translate-y-0.5 hover:border-violet/40 hover:bg-card",
-        item.image && "overflow-hidden sm:pr-[calc(50%+1.25rem)]",
         className
       )}
     >
-      {item.image && (
-        <div className="-mx-5 -mt-5 mb-1 aspect-video overflow-hidden border-b border-border sm:absolute sm:inset-y-0 sm:right-0 sm:m-0 sm:aspect-auto sm:w-1/2 sm:border-b-0 sm:border-l">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={item.image}
-            alt=""
-            width={900}
-            height={720}
-            className="size-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-          />
-        </div>
-      )}
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
           <h3 className="truncate text-base font-semibold tracking-tight">
